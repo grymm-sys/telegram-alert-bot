@@ -1,0 +1,6 @@
+.env
+config.toml
+alertbot-state.json
+__pycache__/
+.pytest_cache/
+data/

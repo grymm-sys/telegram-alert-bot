@@ -1,0 +1,23 @@
+# How often to run all checks, in seconds
+interval = 60
+# Alert only after this many failures in a row (avoids alerts for one slow response)
+fail_threshold = 2
+
+[[http]]
+name = "My website"
+url = "https://example.com/"
+expect_status = 200        # optional, default 200
+contains = "Example Domain" # optional: text that must be on the page
+timeout = 10               # optional, seconds
+
+[[tcp]]
+name = "SSH on my server"
+host = "203.0.113.10"
+port = 22
+
+# Message me when a value in a CSV changes (prices, stock, exchange rates...)
+[[csv]]
+name = "Supplier prices"
+path = "data/prices.csv"
+key_column = "sku"
+value_column = "price"

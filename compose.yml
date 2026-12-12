@@ -1,0 +1,9 @@
+services:
+  alertbot:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./data:/data
+    # If you watch services on the same host, use host.docker.internal as the host name
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
